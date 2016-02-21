@@ -7,6 +7,7 @@ References:
 
 
 2. Azure blogs, by Seth Manheim
+
 https://azure.microsoft.com/en-in/documentation/articles/service-bus-java-how-to-use-jms-api-amqp/
 
 https://azure.microsoft.com/en-in/documentation/articles/service-bus-java-how-to-use-amqp/
